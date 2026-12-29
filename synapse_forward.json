@@ -1,0 +1,11 @@
+{
+    "contract": "bodhi.testing.v2",
+    "identity": "100048777766367/testing",
+    "epoch": 1,
+    "timestamp": 1798505642,
+    "target_repo": "retina",
+    "verdict": "🟢 PASS_ALL_TESTS",
+    "py_compiled": 5,
+    "json_validated": 3,
+    "cid": "3ce25c74c5d43b640636dd8f64b0291564da57a824d16fe9c3dd47eec2f6f092797172a350a6e66aa11440122429e9b6d0399b17d6f6fece616a4cb776625b00"
+}
